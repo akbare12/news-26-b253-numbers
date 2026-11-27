@@ -1,8 +1,8 @@
 # THE WORLD IN ONE DAY — Thursday 26 November 2026
 
-[![make.fun rank](https://make.fun/bounty/news-image-20261126/badge.svg?repo=akbare12/news-26-b253-numbers&metric=rank)](https://make.fun/bounty/news-image-20261126)
-[![make.fun reward](https://make.fun/bounty/news-image-20261126/badge.svg?repo=akbare12/news-26-b253-numbers&metric=reward)](https://make.fun/bounty/news-image-20261126)
-[![make.fun entry](https://make.fun/bounty/news-image-20261126/badge.svg?repo=akbare12/news-26-b253-numbers&metric=entry)](https://github.com/akbare12/news-26-b253-numbers)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b253-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b253-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A one-page newspaper front page summing up the world news of
 **Thursday 26 November 2026** — 37 stories across 6 regions.
